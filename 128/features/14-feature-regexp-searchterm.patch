@@ -26,7 +26,7 @@ diff --git a/mailnews/search/public/nsMsgSearchTerm.h b/mailnews/search/public/n
 +// '/intl/icu/source/i18n/repattrn.cpp'
 +// Furthermore, this build option needs to be cleared:
 +// # DEFINES['UCONFIG_NO_REGULAR_EXPRESSIONS'] = True
-+#include "../../../../intl/icu/source/i18n/unicode/regex.h"
++#include "unicode/regex.h"
 +
 +using namespace U_ICU_NAMESPACE;  // currently icu_73
 +
